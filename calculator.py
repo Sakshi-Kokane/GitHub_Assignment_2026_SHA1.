@@ -1,3 +1,10 @@
+# --------------------------------
+# New Feature Branch Update
+# --------------------------------
+
+print("\nWelcome to the Updated Calculator!")
+print("New changes have been added successfully.")
+print("This update is made in the feature branch.")
 print("===== SIMPLE CALCULATOR =====")
 
 num1 = float(input("Enter first number: "))
