@@ -5,6 +5,9 @@
 print("\nWelcome to the Updated Calculator!")
 print("New changes have been added successfully.")
 print("This update is made in the feature branch.")
+
+print("\nThe Updated Calculator has been shared successfully!")
+
 print("===== SIMPLE CALCULATOR =====")
 
 num1 = float(input("Enter first number: "))
